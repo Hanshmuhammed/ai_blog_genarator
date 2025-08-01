@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environment
+env/
+venv/
+word/           # your virtual environment
+
+# Django stuff
+db.sqlite3
+media/
+staticfiles/
+*.log
+
+# Environment variables
+.env
+*.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# AI/ML model files
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.ckpt
+*.onnx
+
+# Large datasets (optional)
+datasets/
+data/
+*.csv
+*.tsv
+*.json
+
+# IDE / OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+
+# PyCharm / VSCode settings
+*.iml
